@@ -1,9 +1,9 @@
-﻿name: 定时执行 CM 反代 IP 筛选
+name: 定时执行 CM 反代 IP 筛选
 
 on:
   schedule:
-    # 北京时间 19:00 = UTC 11:00
-    - cron: '0 11 * * *'
+    # 北京时间 19:23 = UTC 11:23，避开整点调度高峰
+    - cron: '23 11 * * *'
   workflow_dispatch:
 
 jobs:
